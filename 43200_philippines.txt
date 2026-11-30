@@ -11,3 +11,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://abotparty.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.iag.org.ph/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.luwaran.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bangonbangsamoro.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.davaocity.gov.ph/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://pdplaban.org.ph/

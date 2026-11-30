@@ -791,3 +791,10 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://sindicateuropol.ro/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://aiweekly.co/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://valkey.io/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://blog.hubspot.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://sonicstate.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://jehovaszeugen.de/de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://jehovaszeugen.de/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ciparliamenttracker.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://cyberleek.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://weltnetz.tv/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://stoprussianrecruiters.org/

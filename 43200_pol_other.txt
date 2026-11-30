@@ -2,3 +2,7 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.socialistinternational.or
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.marxista.cat/
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://melbournecitygreens.com/feed/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://pp-international.net/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.remigration-institute.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://whatis.remigration.eu/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://club.remigration-institute.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.identitaere-bewegung.de/

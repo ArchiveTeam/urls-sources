@@ -11,7 +11,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.anarchistnews.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://knack.news/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://rote-hilfe.de/meldungen
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://digit.site36.net/
-random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.proasyl.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://political-prisoners.net/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://sachsen.vvn-bda.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://hambacherforst.org/
@@ -45,3 +44,15 @@ random=RANDOM;all=1;depth=1;url=https://nublogs.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.campact.de/blog/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.genz-regelt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.solidnet.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.infolibertaire.net/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://paris-luttes.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://lahorde.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ripostes.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://alter-vienne.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://rabasse.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://iaata.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.contretemps.eu/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://altermidi.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.blast-info.fr/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.lechni.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://dijoncter.info/

@@ -1,0 +1,2 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://event2.assemblee-nationale.fr/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://presidence.assemblee-nationale.fr/
