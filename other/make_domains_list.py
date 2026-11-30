@@ -156,7 +156,6 @@ if __name__ == '__main__':
         '43200_gov_asia-misc.txt',
         '43200_gov_brazil.txt',
         '43200_gov_bulgaria.txt',
-        '43200_pol_brazil.txt',
         '43200_gov_channel-islands.txt',
         '43200_gov_czechia.txt',
         '43200_gov_domains.txt',
