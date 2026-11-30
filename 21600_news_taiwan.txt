@@ -1,0 +1,5 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ourisland.pts.org.tw/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://taiwan.md/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://taiwan.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.taiwanplus.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://tfc-taiwan.org.tw/

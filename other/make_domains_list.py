@@ -117,6 +117,7 @@ if __name__ == '__main__':
         '21600_news_israel.txt',
         '21600_news_south-africa.txt',
         '21600_news_spain.txt',
+        '21600_news_taiwan.txt',
         '21600_news_vietnam.txt',
         '43200_abkhazia.txt',
         '43200_albania.txt',
@@ -139,6 +140,7 @@ if __name__ == '__main__':
         '43200_cyprus.txt',
         '43200_demoscene.txt',
         '43200_denmark.txt',
+        '43200_edu_taiwan.txt',
         '43200_ethiopia.txt',
         '43200_eu.txt',
         '43200_forums.txt',
@@ -170,6 +172,7 @@ if __name__ == '__main__':
         '43200_gov_grenada.txt',
         '43200_gov_slovakia.txt',
         '43200_gov_south-africa.txt',
+        '43200_gov_taiwan.txt',
         '43200_gov_usa.txt',
         '43200_govt_urls.txt',
         '43200_greece.txt',
@@ -226,6 +229,7 @@ if __name__ == '__main__':
         '43200_pol_serbia.txt',
         '43200_pol_slovakia.txt',
         '43200_pol_south-africa.txt',
+        '43200_pol_taiwan.txt',
         '43200_poland.txt',
         '43200_portugal.txt',
         '43200_romania.txt',
@@ -236,7 +240,6 @@ if __name__ == '__main__':
         '43200_south-ossetia.txt',
         '43200_sweden.txt',
         '43200_syria.txt',
-        '43200_taiwan.txt',
         '43200_thailand.txt',
         '43200_turkey.txt',
         '43200_transnistria.txt',
@@ -290,6 +293,7 @@ if __name__ == '__main__':
         '604800_civil_germany.txt',
         '604800_civil_spain.txt',
         '604800_com_germany.txt',
+        '604800_com_taiwan.txt',
         '604800_defense.txt',
         '604800_leftist.txt',
         '604800_others.txt',
@@ -306,8 +310,9 @@ if __name__ == '__main__':
         '604800_pol_slovakia.txt',
         '604800_pol_slovakia_2027_elections.txt',
         '604800_pol_south-africa.txt',
+        '604800_pol_taiwan.txt',
         '604800_sports.txt',
-        '2629800_blog_post_deleters.txt',
+        '2629800_blog_post_deleters.txt'
     ]
     files = sys.argv[1:]
     if len(files) == 0:
