@@ -114,6 +114,7 @@ if __name__ == '__main__':
         '3600_wikidata_Q15265344_broadcaster.wikidata.txt',
         '3600_xrel.txt',
         '21600_news_brazil.txt',
+        '21600_news_china_people.com.cn.txt',
         '21600_news_france.txt',
         '21600_news_israel.txt',
         '21600_news_south-africa.txt',
