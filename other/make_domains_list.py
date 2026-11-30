@@ -106,6 +106,7 @@ if __name__ == '__main__':
         '3600_medical_research.txt',
         '3600_news_crypto_sites.txt',
         '3600_others.txt',
+        '3600_status_pages.txt',
         '3600_tech_link_forums.txt',
         '3600_ukraine-war-stats.txt',
         '3600_web3isgoinggreat_com.txt',
