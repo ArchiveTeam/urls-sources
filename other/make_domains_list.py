@@ -174,6 +174,7 @@ if __name__ == '__main__':
         '43200_gov_grenada.txt',
         '43200_gov_slovakia.txt',
         '43200_gov_south-africa.txt',
+        '43200_gov_spain_regional.txt',
         '43200_gov_taiwan.txt',
         '43200_gov_usa.txt',
         '43200_govt_urls.txt',
@@ -231,6 +232,7 @@ if __name__ == '__main__':
         '43200_pol_serbia.txt',
         '43200_pol_slovakia.txt',
         '43200_pol_south-africa.txt',
+        '43200_pol_spain.txt',
         '43200_pol_taiwan.txt',
         '43200_poland.txt',
         '43200_portugal.txt',
@@ -312,6 +314,7 @@ if __name__ == '__main__':
         '604800_pol_slovakia.txt',
         '604800_pol_slovakia_2027_elections.txt',
         '604800_pol_south-africa.txt',
+        '604800_pol_spain.txt',
         '604800_pol_taiwan.txt',
         '604800_sports.txt',
         '2629800_blog_post_deleters.txt'
