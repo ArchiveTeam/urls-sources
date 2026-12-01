@@ -11,7 +11,7 @@ def main():
     lines = set()
     for url in re.findall('"(/list/[^/]+/new)"', r.text):
         lines.add(PREFIX+BASE_URL+url)
-    with open('3600_arxiv.txt', 'w') as f:
+    with open('900_arxiv.txt', 'w') as f:
         f.write('\n'.join(sorted(lines)))
 
 if __name__ == '__main__':
