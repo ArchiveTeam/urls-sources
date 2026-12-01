@@ -1,0 +1,5 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.alderneychamber.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.guernseyroyalcourt.gg/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://sarkgov.co.uk/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.sark.co.uk/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://courtofalderney.gg/

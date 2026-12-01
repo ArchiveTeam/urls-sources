@@ -185,3 +185,12 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://leftcoastrightwatch.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bgr-darmstadt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://barrikade.info/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kommunistische-organisation.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://valleesenlutte.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://radiogalere.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://desarmerbollore.net/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ecoleemancipee.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://mouais.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://lesautrespossibles.fr/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://lesjours.fr/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://alter1fo.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://labogue.info/
