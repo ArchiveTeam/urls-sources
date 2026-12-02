@@ -1,0 +1,6 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kvyatkovskyy.foundation/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kristti.com.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://smr.sd.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://migrants.ua-city.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://yes-ukraine.org/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://yes-ukraine.org/ua/

@@ -1,2 +1,11 @@
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://frankfurt-for-ukraine.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ukraine-wiederaufbauen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://signmyrocket.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://nafo-ofan.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://food.ab3.support/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.razomforukraine.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://medhelpdnipro.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://eu4pfm.com.ua/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kyiv-oblast.eurosolidarity.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://eu4pfm.com.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://sluga-narodu.com/

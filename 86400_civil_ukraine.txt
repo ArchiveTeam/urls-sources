@@ -1,0 +1,13 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://litsey.sd.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.molfar.institute/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://j-mama.imi.org.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.molfar.institute/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://legal100.org.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://mista.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://restartukraine.com.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://docudays.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://neweurope.org.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://neweurope.org.ua/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ubi.org.ua/uk
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ubi.org.ua/en
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.auc.org.ua/
