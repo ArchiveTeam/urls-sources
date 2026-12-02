@@ -1,0 +1,7 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://promolex.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://promolex.md/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://promolex.md/ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://101.promolex.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://electorala.monitor.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.anticoruptie.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://moldova.md/
