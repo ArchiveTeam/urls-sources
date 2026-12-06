@@ -1746,3 +1746,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://bielefeld.bsw-vg.nrw/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://grundrecht-kdv.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://uckermark.bb.bsw-vg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://bsw-mse.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kommunistischepartei.de/

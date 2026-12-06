@@ -233,7 +233,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://european-alternatives.eu/late
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://www.blender.org/feed/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.parlnet.org/articles/
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://verbotengut.at/feed/
-random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.drone-directory.com.ua/search-the-directory/
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://calnewport.com/feed/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://blogs.esa.int/rocketscience/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.unfuckamericatour.com/
@@ -365,3 +364,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://reset-network.eu/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://garage.ericasynths.lv/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://rodyduterte.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://rodrigoroaduterte.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://twitchadvertising.tv/

@@ -1,0 +1,9 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://team-arbeit-hamburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.hamburgische-buergerschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.hamburg-activecity.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://rebbz-wandsbek-nord.hamburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://hibb.hamburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fbhh-evergabe.web.hamburg.de/evergabe.bieter/eva/supplierportal/fhh/tabs/home
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://bildungsserver.hamburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bsw-hamburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://bs27.hamburg.de/

@@ -49,3 +49,10 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.einewelt-sachsen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.demokratiestaerkerinnen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://bonn-ramallah.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://netzwerk-friedenssteuer.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://saechsische-jugendstiftung.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.helfendewaende.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.help-ev.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.verein-gemeinsam.eu/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://medien-weiter-bildung.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://organizing-germany.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://charkiw-nuernberg.de/

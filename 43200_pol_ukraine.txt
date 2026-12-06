@@ -1,0 +1,9 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://yatsenyuk.org.ua/en
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://yatsenyuk.org.ua/ua
+random=RANDOM;all=1;keep_all=1;depth=1;url=http://ba.org.ua
+random=RANDOM;all=1;keep_all=1;depth=1;url=http://sluganarodu.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://eurosolidarity.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://agroparty.org.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://goloszmin.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kyiv.klichko.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://strategy.ua/

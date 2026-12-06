@@ -100,3 +100,10 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.errorinstruments.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kampnagel.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://artviewer.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.hkb-idr.ch/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://szene-hamburg.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.buecherhallen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.centrumjp2.pl/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ins-bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://museen.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kultur.ostfriesischelandschaft.de/

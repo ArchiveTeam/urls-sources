@@ -19,3 +19,16 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://kommunale-jobcenter.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.heidewasser.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.halberstadtwerke.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.abikw.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.wilhelmshaven.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.braunschweig.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.oldenburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.osnabrueck.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.grafschaft-bentheim-tourismus.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.oldenburger-muensterland.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ostfriesland.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.emsland.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.lueneburger-heide.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.landkreis-zwickau.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=http://www.stadt-meissen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ahlden.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.rakcelle.de/

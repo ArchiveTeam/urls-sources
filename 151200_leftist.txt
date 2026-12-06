@@ -194,3 +194,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://lesautrespossibles.fr/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://lesjours.fr/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://alter1fo.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://labogue.info/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.doew.at/

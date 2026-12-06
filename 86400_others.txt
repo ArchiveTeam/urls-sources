@@ -798,3 +798,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://ciparliamenttracker.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://cyberleek.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://weltnetz.tv/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://stoprussianrecruiters.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ukraincy.org.pl/

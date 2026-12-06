@@ -526,3 +526,15 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://udmurtia.ldpr.ru/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kamchatka.ldpr.ru/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://tyumen.ldpr.ru/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://ynao.ldpr.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.vniief.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://naukarosatom.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://naukarosatom.ru/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://en.scientificrussia.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://scientificrussia.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://atommedia.online/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://atommedia.online/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.niiis.nnov.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://opros.greenatom.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.greenatom.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.biblioatom.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://strana-rosatom.ru/

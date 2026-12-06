@@ -33,3 +33,9 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://xtractone.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://devdroid.tech/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://devdroid.tech/en/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://quantum-systems.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://donaustahl.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://thefourthlaw.ai/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://thefourthlaw.ai/news
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.drone-directory.com.ua/search-the-directory/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://oddsystems.io/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://oddsystems.io/en/

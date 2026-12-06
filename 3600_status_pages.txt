@@ -19,3 +19,5 @@ random=RANDOM;all=1;url=https://www.dockerstatus.com/
 random=RANDOM;all=1;url=https://www.datev-status.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.ionos.cloud/
 random=RANDOM;all=1;url=https://status.matrix.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.hetzner.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.bayern.dlrg.de/
