@@ -312,7 +312,7 @@ if __name__ == '__main__':
         '604800_aid_ukraine.txt',
         '604800_arts+culture.txt',
         '604800_big-tech.txt',
-        '604800_ccc.txt',
+        '604800_ccc+hackspaces.txt',
         '604800_civil_czechia.txt',
         '604800_civil_germany.txt',
         '604800_civil_spain.txt',
