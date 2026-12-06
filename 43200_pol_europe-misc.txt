@@ -56,7 +56,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://motoristesobe.
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://pomak.ba/?feed=rss2
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://nazory.aktualne.cz/rss/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://piratenpartij.nl/
-random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://socialistii.md/feed/
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://www.sbb.ba/feed/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://svobodny-svet.cz/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.demos-rs.com/

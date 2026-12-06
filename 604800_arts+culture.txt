@@ -185,3 +185,11 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://times-movement.eu/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kmfdm.net/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.superbooth.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.twitchcon.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.tagderarchitektur-sachsen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.kulturstiftung-hh.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://buehnenbund.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.muff-potter.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://bibliothek.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://archaeologie.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://platt.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://gezeitenkonzerte.ostfriesischelandschaft.de/
