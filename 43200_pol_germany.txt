@@ -1747,3 +1747,10 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://grundrecht-kdv.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://uckermark.bb.bsw-vg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://bsw-mse.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kommunistischepartei.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.mit-bund.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.spd-land-bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://gruene-bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://spd-fraktion-bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://gruene-fraktion-bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://cdu-bremerhaven.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.gruene-tuebingen.de/

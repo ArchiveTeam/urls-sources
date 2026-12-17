@@ -1,1 +1,13 @@
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://starweb.hessen.de/portal/browse.tt.html
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://hessischer-landtag.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.parlamentsdatenbank.hessischer-landtag.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://starweb.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://parlamente.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://hil.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://statistik.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://landesarchiv.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ki-hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://digitales.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.breitbandbuero-hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.kompetenzstelle-mobilfunk-hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://gigabitgipfel.breitbandbuero-hessen.de/

@@ -114,3 +114,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://bez-zollernalb.dlrg-jugend.de
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://bez-westpfalz.dlrg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://herrenberg.dlrg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://itzehoe.dlrg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://schwaebisch-gmuend.dlrg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://asperg.dlrg.de/

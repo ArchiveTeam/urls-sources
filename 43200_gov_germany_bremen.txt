@@ -1,0 +1,16 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.buergermeister.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.welterbe.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.finanzen.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ortsamt-oberneuland.bremen.de/aktuelles-1464
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ortsamt-borgfeld.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ortsamt-borgfeld.de/aktuelles-news-1474
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ortsamt-huchting.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.senatspressestelle.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.senatspressestelle.bremen.de/pressemitteilungen-1464
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.rathaus.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bildung.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://frauenseiten.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.kultur.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.inneres.bremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://europapunktbremen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bremische-buergerschaft.de/
