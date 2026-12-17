@@ -1,0 +1,10 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://liberal.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://press-presse.liberal.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.blocquebecois.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://conservative.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.conservateur.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.greenparty.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ndp.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.peoplespartyofcanada.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.chp.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.chp.ca/fr/accueil

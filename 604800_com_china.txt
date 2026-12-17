@@ -1,0 +1,3 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.byd.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bydeurope.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://tencent.ai/

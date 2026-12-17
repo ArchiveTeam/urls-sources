@@ -14,3 +14,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://transgenderni.org.uk/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://csdmagdeburg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://csd-dresden.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://csdhalle.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.pridebarcelona.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://rochester.lgbt/

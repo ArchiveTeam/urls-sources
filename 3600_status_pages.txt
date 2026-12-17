@@ -21,3 +21,14 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.ionos.cloud/
 random=RANDOM;all=1;url=https://status.matrix.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.hetzner.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.bayern.dlrg.de/
+random=RANDOM;all=1;url=https://status.haveibeenpwned.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://status.opensuse.org/
+random=RANDOM;all=1;url=https://www.ionos-status.com/
+random=RANDOM;all=1;url=https://status.infrawatch.com/
+random=RANDOM;all=1;url=https://status.nscale.com/
+random=RANDOM;all=1;url=https://status.huggingface.co/
+random=RANDOM;all=1;url=https://status.ktt-ol.de/
+random=RANDOM;all=1;url=https://status.ktt-ol.de/api/spaceInfo
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://azure.status.microsoft/
+random=RANDOM;all=1;url=https://status.nura.eco/
+random=RANDOM;all=1;url=https://status.ifttt.com/

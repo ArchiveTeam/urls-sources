@@ -1,0 +1,14 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://landtag.ltsh.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://landtag.ltsh.de/presseticker/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://e-lissh.landtag.ltsh.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://serviceportal.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://bibliographie.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://enrichment.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://evonfaq.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://evi-faq.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://juleicavae.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://orp.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://umweltportal.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://wiki.datenfabrik.schleswig-holstein.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://zufish.schleswig-holstein.de/

@@ -1,5 +1,4 @@
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://annaburg.info/
-random=RANDOM;all=1;keep_all=1;depth=1;url=https://frauenseiten.bremen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://kommunaler-notbetrieb.de/feed/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.nsgb.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://ratsinfo.dresden.de/
@@ -10,7 +9,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.magdeburg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.wernigerode.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.hoheboerde.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://halle.de/
-random=RANDOM;all=1;keep_all=1;depth=1;url=https://padoka.landtag.sachsen-anhalt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bistum-magdeburg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://cms.bistum-magdeburg.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.calbe.de/
@@ -32,3 +30,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.landkreis-zwickau.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=http://www.stadt-meissen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ahlden.info/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.rakcelle.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://zib.landkreis-boerde.de/

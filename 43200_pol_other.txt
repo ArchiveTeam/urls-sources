@@ -6,3 +6,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.remigration-institute.com
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://whatis.remigration.eu/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://club.remigration-institute.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.identitaere-bewegung.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://communistcrimes.org/en
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://communistcrimes.org/et
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://communistcrimes.org/ru

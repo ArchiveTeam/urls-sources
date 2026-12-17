@@ -1,0 +1,5 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://kanselarij.belgium.be/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://news.belgium.be/nl
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://news.belgium.be/fr
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://news.belgium.be/de
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://news.belgium.be/en

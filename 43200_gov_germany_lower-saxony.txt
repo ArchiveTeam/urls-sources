@@ -62,3 +62,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.pd-goe.polizei-nds.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.pd-h.polizei-nds.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.pd-ol.polizei-nds.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.pd-os.polizei-nds.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://polizei-studium.de/

@@ -74,3 +74,11 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://jobs.nvidia.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://projectzero.google/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.nvidia.cn/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://blogs.nvidia.cn/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.redhat.com/en
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.suse.com/blog/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://news.opensuse.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.nscale.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.supermicro.com/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.supermicro.com/en/newsroom/pressreleases
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ir.supermicro.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.vastdata.com/

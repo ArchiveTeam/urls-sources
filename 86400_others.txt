@@ -716,7 +716,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://totinsights.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://blogs.sw.siemens.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://amaniafrica-et.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://costofwar.com/
-random=RANDOM;all=1;keep_all=1;depth=1;url=https://robotics-institute-germany.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://bhekisisa.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.rtx.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://giuliochinappi.com/
@@ -799,3 +798,8 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://cyberleek.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://weltnetz.tv/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://stoprussianrecruiters.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://ukraincy.org.pl/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.rolls-roycemotorcars.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://newsroom.rolls-roycemotorcars.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.die-medienanstalten.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://omarchy.ph/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://puri.sm/

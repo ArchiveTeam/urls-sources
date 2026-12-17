@@ -10,3 +10,8 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://foundation.bot/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://innovation.ebayinc.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://partner.aliyun.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://qwen.ai/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://opensource.suse.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://events.opensuse.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.nscale.com/newsroom
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.nscale.com/blog
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://learn-more.supermicro.com/data-center-stories

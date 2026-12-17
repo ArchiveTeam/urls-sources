@@ -41,3 +41,12 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://prokuror-pmr.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://ecology-pmr.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://report.gospmr.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://gssi-pmr.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://mid.gospmr.org/en
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://pochtapmr.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ef-pmr.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=http://minsoctrud.gospmr.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://sakha-sr.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://vybor26.sakha-sr.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://domtoto.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ostk-pmr.ru/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://mincifra.gospmr.org/
