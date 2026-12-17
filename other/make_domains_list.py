@@ -345,6 +345,7 @@ if __name__ == '__main__':
         '604800_pol_south-africa.txt',
         '604800_pol_spain.txt',
         '604800_pol_taiwan.txt',
+        '604800_transnistria.txt',
         '604800_russia.txt',
         '604800_sports.txt',
         '2629800_blog_post_deleters.txt'

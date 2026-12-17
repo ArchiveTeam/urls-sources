@@ -1,0 +1,8 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://pridnestrovie-tourism.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://pridnestrovie-tourism.com/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://visitpmr.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://tourismpmr.org/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://tourismpmr.org/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://les-pmr.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ttgpmr.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://lyfa.sakha-sr.ru/
