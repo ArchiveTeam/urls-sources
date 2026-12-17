@@ -8,3 +8,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.adept.md/ro
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.adept.md/en
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.infotag.md/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://diez.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://point.md/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://tsv.md/

@@ -364,4 +364,7 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://reset-network.eu/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://garage.ericasynths.lv/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://rodyduterte.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://rodrigoroaduterte.com/
-random=RANDOM;all=1;keep_all=1;depth=1;url=https://twitchadvertising.tv/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://blog.zulip.com/
+random=RANDOM;deep_extract=1;url=https://sciop.net/rss/all.rss
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.lilithwittmann.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://links.lilithwittmann.de/

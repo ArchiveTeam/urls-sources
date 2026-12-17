@@ -81,3 +81,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://my.china-embassy.gov.cn/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spanish.shanghai.gov.cn/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://ysxw.cctv.cn/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://news.buaa.edu.cn/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fushun.gov.cn/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://ga.fushun.gov.cn/

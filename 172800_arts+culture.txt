@@ -107,3 +107,10 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ostfriesischelandschaft.d
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://ins-bremen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://museen.ostfriesischelandschaft.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kultur.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.museunacional.cat/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.puppentheater-magdeburg.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.museen-altmarkkreis.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://icom-deutschland.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.iti-germany.de/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.iti-germany.de/de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://generator.uni-trier.de/

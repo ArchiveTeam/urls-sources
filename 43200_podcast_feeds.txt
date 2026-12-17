@@ -90,3 +90,5 @@ random=RANDOM;deep_extract=1;url=https://podcasts.darmstadt.social/@thinkpadmuse
 random=RANDOM;deep_extract=1;url=https://www.tfradio.net/feed/podcast/
 random=RANDOM;deep_extract=1;url=https://omny.fm/shows/future-of-coding/playlists/podcast.rss
 random=RANDOM;deep_extract=1;url=https://omapodcast.de/feed/podcast/omapodcast-de/
+random=RANDOM;deep_extract=1;url=https://www.fahrradstadt-magazin.de/feed/podcast/allgemein
+random=RANDOM;deep_extract=1;url=https://cast.nura.eco/feed.rss

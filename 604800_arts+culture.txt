@@ -193,3 +193,8 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://bibliothek.ostfriesischelands
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://archaeologie.ostfriesischelandschaft.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://platt.ostfriesischelandschaft.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://gezeitenkonzerte.ostfriesischelandschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://lecanonfrancais.fr/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.spenglermuseum.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.filmfestbremen.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://okeanelzy.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://okeanelzy.com/en/

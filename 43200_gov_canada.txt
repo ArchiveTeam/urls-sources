@@ -1,0 +1,8 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.canada.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.elections.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.elections.ab.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://elections.montreal.ca/fr/nouvelles/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://elections.montreal.ca/en/news/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.electionsquebec.qc.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.noscommunes.ca/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ourcommons.ca/
