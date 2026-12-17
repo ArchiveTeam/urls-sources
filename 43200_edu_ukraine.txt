@@ -4,3 +4,6 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://kyivtest.org.ua/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://nuph.edu.ua/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://pdmu.edu.ua/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://duikt.edu.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://study.dmu.edu.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://dmu.edu.ua/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://college.nuph.edu.ua/
