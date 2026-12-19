@@ -53,7 +53,6 @@ random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.canoncityd
 random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.petaluma360.com/feed/atom/
 random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.pe.com/feed/atom/
 random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.fortmorgantimes.com/feed/atom/
-random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.thereporteronline.com/feed/atom/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumnews1.com/oh/columbus
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumnews1.com/oh/cleveland
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumnews1.com/oh/dayton
@@ -105,3 +104,9 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumlocalnews.com/us/snpl
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumlocalnews.com/al/alabama
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumnews1.com/ca/la
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://spectrumlocalnews.com/ca/sacramento
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://orchardcitydispatch.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://cedaredgebeacon.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://palisadechronicle.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://montrosebulletin.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://deltaobserver.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fruitadaily.com/
