@@ -110,3 +110,12 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://palisadechronicle.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://montrosebulletin.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://deltaobserver.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://fruitadaily.com/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.akronnewsreporter.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.eptrail.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.julesburgadvocate.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.lamarledger.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.journal-advocate.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.coloradodaily.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.broomfieldenterprise.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.fortmorgantimes.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.burlington-record.com/feed/atom/
