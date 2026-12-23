@@ -119,3 +119,4 @@ random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.coloradoda
 random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.broomfieldenterprise.com/feed/atom/
 random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.fortmorgantimes.com/feed/atom/
 random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.burlington-record.com/feed/atom/
+random=RANDOM;all=1;keep_all=1;deep_extract=1;depth=1;url=https://www.pilotonline.com/feed/atom/
