@@ -1,0 +1,10 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://help.ccc.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://eventphone.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.hamburg-messe.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://events.ccc.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://engel.events.ccc.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://c3nav.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://c3.wtf/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/events/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/speaker/

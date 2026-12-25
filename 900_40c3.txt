@@ -1,0 +1,8 @@
+random=RANDOM;all=1;url=https://status.c3nav.de/
+random=RANDOM;all=1;url=https://c3queue.de/
+random=RANDOM;all=1;url=https://c3queue.de/data
+random=RANDOM;all=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/
+random=RANDOM;all=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/events/
+random=RANDOM;all=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/speakers/
+random=RANDOM;all=1;url=https://dashboard.congress.ccc.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://dashboard.eventphone.de/
