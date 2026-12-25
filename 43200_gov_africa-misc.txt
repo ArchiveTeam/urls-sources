@@ -94,3 +94,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.osgf.gov.ng/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://fmiti.gov.ng/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://inecnews.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://von.gov.ng/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.dge.gov.gn/

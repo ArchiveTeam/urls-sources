@@ -48,3 +48,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://physik.rptu.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kunstgeschichte-kongress.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://amt.copernicus.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.atmospheric-measurement-techniques.net/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://nfdi4energy.uol.de/

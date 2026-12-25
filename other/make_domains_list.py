@@ -335,6 +335,7 @@ if __name__ == '__main__':
         '604800_com_ukraine.txt',
         '604800_com_usa.txt'
         '604800_defense.txt',
+        '604800_edu_germany.txt',
         '604800_leftist.txt',
         '604800_others.txt',
         '604800_pol_bosnia+herzegovina.txt',

@@ -119,3 +119,9 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.alphadekade.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://produkt.gsb.bund.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://mit-dir-fuer-uns-alle.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bmbfsfj.bund.de/bmbfsfj/aktuelles/alle-meldungen
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.familienplanung.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.was-ist-los-mit-jaron.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.klicksafe.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.hilfe-portal-missbrauch.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://id.bund.de/en/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://id.bund.de/de/

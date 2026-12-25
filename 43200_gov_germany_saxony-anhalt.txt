@@ -194,3 +194,11 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://jugendpolitik.sachsen-anhalt.
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://kompass.sachsen-anhalt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://natura2000.sachsen-anhalt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://reparaturatlas.sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.gewaltfreies-sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://eufonds.sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.agsa.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://presse.investieren-in-sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.investieren-in-sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://sachsen-anhalt-kanns-halt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.invest-in-saxony-anhalt.com/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://hier-we-go.de/
