@@ -14,3 +14,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.kultur.bremen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.inneres.bremen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://europapunktbremen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.bremische-buergerschaft.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.amtfuersozialedienste.bremen.de/

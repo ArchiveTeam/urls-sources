@@ -11,3 +11,7 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://digitales.hessen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.breitbandbuero-hessen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.kompetenzstelle-mobilfunk-hessen.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://gigabitgipfel.breitbandbuero-hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://staatsgerichtshof.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://politischebildung.hessen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.wie-digital-bin-ich.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://staatskanzlei.hessen.de/

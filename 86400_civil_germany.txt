@@ -33,3 +33,16 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.queer-in-sachsen-anhalt.d
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://dpg-sachsen-anhalt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://lv-sachsen-anhalt.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.mv-sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.lamsa.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.lagfa-lsa.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://gruenesband-sachsen-anhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.profamilia.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://awo-schwanger.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://zwangsheirat.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.awo-sachsenanhalt.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.dfwr.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.maedchenhaus-kiel.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.medien-in-die-schule.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://frauenrechte.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://frauennetzwerk-sh.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://pinkstinks.de/

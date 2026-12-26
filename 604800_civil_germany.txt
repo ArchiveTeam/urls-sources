@@ -74,3 +74,12 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://verein.museum-digital.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://blog.museum-digital.org/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.vdl-denkmalpflege.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.zukunftsrat.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://oercamp.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://d2030.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.maedchenhaus-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://thueringen-weltoffen.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://datenzentren-nein-danke.ch/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://datenzentren-nein-danke.ch/veranstaltungen/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://baum-des-jahres.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.ls-suchtfragen-lsa.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://adoptrevolution.org/

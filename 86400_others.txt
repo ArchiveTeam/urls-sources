@@ -803,3 +803,7 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://newsroom.rolls-roycemotorcars
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.die-medienanstalten.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://omarchy.ph/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://puri.sm/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.solarpunk-pioneers.org/
+random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://ctftime.org/writeups/rss/
+random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://ctftime.org/event/list/upcoming/rss/
+random=RANDOM;all=1;keep_all=1;depth=1;deep_extract=1;url=https://ctftime.org/event/list/archive/rss/

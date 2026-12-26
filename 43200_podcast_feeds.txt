@@ -92,3 +92,4 @@ random=RANDOM;deep_extract=1;url=https://omny.fm/shows/future-of-coding/playlist
 random=RANDOM;deep_extract=1;url=https://omapodcast.de/feed/podcast/omapodcast-de/
 random=RANDOM;deep_extract=1;url=https://www.fahrradstadt-magazin.de/feed/podcast/allgemein
 random=RANDOM;deep_extract=1;url=https://cast.nura.eco/feed.rss
+random=RANDOM;deep_extract=1;url=https://wirkstoffradio.de/feed/mp3/

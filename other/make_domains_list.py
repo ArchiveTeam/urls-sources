@@ -61,6 +61,7 @@ def main(files: typing.List[str]):
 if __name__ == '__main__':
     default_files = [
         '60_tech_link_forums.txt',
+        '900_40c3.txt',
         '600_tech_link_forums.txt',
         '600_ukr_net_sites.txt',
         '900_50states-com_news.txt',
@@ -98,6 +99,7 @@ if __name__ == '__main__':
         '900_wikidata_string_news.txt',
         '900_world-newspapers-com.txt',
         '1800_misc.txt',
+        '3600_40c3.txt',
         '3600_blog_aggregators.txt',
         '3600_github_gabefair_News-and-Culture-Websites.txt',
         '3600_govinfo.txt',
@@ -113,6 +115,7 @@ if __name__ == '__main__':
         '3600_wikidata_Q1331793_media-company.wikidata.txt',
         '3600_wikidata_Q15265344_broadcaster.wikidata.txt',
         '3600_xrel.txt',
+        '21600_40c3.txt',
         '21600_news_brazil.txt',
         '21600_news_china_people.com.cn.txt',
         '21600_news_france.txt',
@@ -335,6 +338,7 @@ if __name__ == '__main__':
         '604800_com_ukraine.txt',
         '604800_com_usa.txt'
         '604800_defense.txt',
+        '604800_edu_germany.txt',
         '604800_leftist.txt',
         '604800_others.txt',
         '604800_pol_bosnia+herzegovina.txt',

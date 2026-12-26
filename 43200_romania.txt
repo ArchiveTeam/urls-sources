@@ -5,3 +5,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://bucharestdailynews.com/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://basilica.ro/en/
 #REASON=DUPLICATE#random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.euractiv.ro/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://revista22.ro/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://universul.net/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.aradihirek.ro/

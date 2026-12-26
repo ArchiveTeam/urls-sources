@@ -1,0 +1,8 @@
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://amann-winkel-lab.physics.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://www.forschungsdaten.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://zukunft.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://isoma.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://environmental.economics.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://quantitative-methoden.soziologie.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://theater.uni-mainz.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://prisma.uni-mainz.de/
