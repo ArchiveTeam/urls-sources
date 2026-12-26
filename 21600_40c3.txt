@@ -8,3 +8,4 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://c3.wtf/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/events/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/fahrplan/speaker/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/abfahrplan/speakers/

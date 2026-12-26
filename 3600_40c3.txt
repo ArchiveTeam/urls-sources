@@ -36,3 +36,5 @@ random=RANDOM;all=1;keep_all=1;depth=1;url=https://events.ccc.de/congress/2026/h
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://angelfood.events.ccc.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://infobeamer.c3voc.de/
 random=RANDOM;all=1;keep_all=1;depth=1;url=https://netbox.c3voc.de/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/abfahrplan/
+random=RANDOM;all=1;keep_all=1;depth=1;url=https://fahrplan.events.ccc.de/congress/2026/abfahrplan/events/
